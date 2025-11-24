@@ -1,0 +1,145 @@
+/* Admin Page Styles */
+.admin-page {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #f4f6fa;
+  min-height: 100vh;
+}
+
+.admin-header {
+  font-size: 2rem;
+  color: #0077cc;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Admin Panel Container */
+.admin-panel {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fff;
+  border: 2px solid #0077cc;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Admin Buttons */
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+  gap: 20px;
+}
+
+.admin-actions button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  min-width: 150px;
+}
+
+.admin-actions button:hover {
+  background-color: #005fa3;
+}
+
+/* Table Styles for Admin Data */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.admin-table th {
+  background-color: #0077cc;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.admin-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Search Bar */
+.admin-search {
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.admin-search input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Admin Notification */
+.admin-notification {
+  margin-top: 1rem;
+  padding: 15px;
+  background-color: #e0ffe0;
+  color: #006600;
+  border: 1px solid #00cc00;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Error Alert */
+.admin-error {
+  margin-top: 1rem;
+  padding: 15px;
+  background-color: #ffe0e0;
+  color: red;
+  border: 1px solid #ff4d4d;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.admin-modal-button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  position: relative;
+}
+
+.admin-modal-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+select.form-control {
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  padding: 0.375rem 0.75rem;
+  height: calc(2.25rem + 2px);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #495057;
+  background-color: #fff;
+}
+
+.roleName-changeRole {
+  color: #0077cc;
+}

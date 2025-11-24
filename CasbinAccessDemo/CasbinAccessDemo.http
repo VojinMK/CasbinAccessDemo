@@ -1,0 +1,6 @@
+@CasbinAccessDemo_HostAddress = http://localhost:5244
+
+GET {{CasbinAccessDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

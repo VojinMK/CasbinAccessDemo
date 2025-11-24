@@ -1,0 +1,2 @@
+﻿p, r.sub.Role == "admin" && r.sub.IsRegisteredUser == true, /abac, GET
+p, r.sub.Role == "user" && r.sub.IsRegisteredUser == true, /abac, GET

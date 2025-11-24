@@ -1,0 +1,24 @@
+p, admin, /admin, GET
+p, admin, /users, GET
+p, admin, /policy, GET
+p, admin, /profile, GET
+p, admin, /profile, PUT
+p, admin, /add-user, POST
+p, admin, /add-role, POST
+p, admin, /add-policy, POST
+p, admin, /delete-policy, DELETE
+p, admin, /delete-user, DELETE
+p, admin, /all-roles, GET
+p, admin, /delete-role, DELETE
+p, admin, /change-role, PUT
+p, admin, /about, GET
+p, user, /about, GET
+p, none, /about, GET
+p, user, /profile, GET
+p, user, /profile, PUT
+g, alice, admin
+g, bob, user
+g, marc, none
+g2, , none
+g2, , admin
+g2, , user

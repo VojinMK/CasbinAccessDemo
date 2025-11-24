@@ -1,0 +1,253 @@
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2 {
+  color: #0077cc;
+}
+
+/* User Page Styles */
+.user-page {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.button-group {
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  /* Align buttons horizontally */
+}
+
+.button-group button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: auto;
+}
+
+.button-group button:hover {
+  background-color: #005fa3;
+}
+
+.back-button {
+  padding: 10px 25px;
+  font-size: 1rem;
+  background-color: #005fa3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 1.5rem;
+  margin-left: 36px;
+}
+
+.back-button-profile {
+  padding: 10px 25px;
+  font-size: 1rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 1.5rem;
+  margin-left: 36px;
+}
+
+.back-button:hover {
+  background-color: red;
+}
+
+/* Update Form Styles */
+.update-form {
+  margin-top: 1.5rem;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.update-form input {
+  display: block;
+  margin: 0.5rem auto;
+  padding: 8px;
+  width: 100%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.update-button {
+  margin-top: 1rem;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+.update-button:hover {
+  background-color: #005fa3;
+}
+
+/* Success Circle Styles */
+.success-circle {
+  margin: 1rem auto;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: green;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+}
+
+/* Profile Page Wrapper */
+.profile-page-wrapper {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #f4f6fa;
+}
+
+/* Casbin Border Styles */
+.casbin-border-top,
+.casbin-border-bottom {
+  font-size: 1.1rem;
+  color: #555;
+  margin: 10px 0;
+  letter-spacing: 2px;
+  font-weight: bold;
+  text-shadow: 0 0 1px #aaa;
+  text-transform: uppercase;
+}
+
+/* Profile Window Styles */
+.profile-window {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border: 2px solid #0077cc;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+  position: relative;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Profile Header */
+.profile-header h2 {
+  margin-bottom: 1rem;
+  color: #0077cc;
+  border-bottom: 2px dashed #ccc;
+  padding-bottom: 0.5rem;
+  font-size: 1.4rem;
+}
+
+/* Profile Content */
+.profile-content {
+  color: #333;
+  line-height: 1.6;
+  white-space: pre-line;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Modal Styles for Success Message */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+}
+
+.modal-content h4 {
+  color: green;
+  font-size: 1.4rem;
+}
+
+.modal-content p {
+  color: #333;
+}
+
+.close-modal-button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.close-modal-button:hover {
+  background-color: #005fa3;
+}
+
+/* Error Message */
+.error {
+  color: red;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
