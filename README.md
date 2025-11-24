@@ -55,7 +55,7 @@ The solution includes a simple React frontend that makes it easy to test roles, 
 
 ---
 
-## 👤 Roles in the System
+## Roles in the System
 
 | Role  | Description |
 |-------|-------------|
