@@ -90,7 +90,7 @@ The React interface serves as a practical presentation layer for testing users, 
 
 ## Admin Page Preview
 
-![Admin Page](docs/UI%20Pictures/admin.png)
+![Admin Page](docs/screenshots/admin.PNG)
 
 ---
 
