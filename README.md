@@ -78,4 +78,20 @@ I implemented:
 - Complete end-to-end authorization testing environment  
 - Documentation of how Casbin models, policies, and adapters work internally (docs folder)
 
+---
+
+## Frontend Note
+
+The frontend was intentionally kept simple and was developed primarily to demonstrate and test the backend authorization functionality.
+
+The main focus of this project was **backend development**, including the implementation of RBAC and ABAC models, dynamic policy management, Casbin integration, storage adapters, and secure API authorization flows.
+
+The React interface serves as a practical presentation layer for testing users, roles, attributes, and access policies in real time.
+
+## Admin Page Preview
+
+![Admin Page](docs/UI%20Pictures/admin.png)
+
+---
+
 This project helped me build a deep understanding of **policy-based authorization, access-control models, and secure API architecture**.
